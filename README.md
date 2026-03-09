@@ -30,20 +30,10 @@ Weather API – OpenWeatherMap / WeatherAPI / Custom API
 
 Font Awesome – Icons and visual elements
 
-Google Fonts – Typography
+Google Fonts – Typography<br>
 
-📁 Project Structure
-text
-live-weather-app/
-├── index.html          # Main HTML file
-├── style.css           # All styles and responsive design
-├── script.js           # JavaScript logic and API calls
-├── assets/             # Images and icons
-│   ├── icons/          # Weather icons
-│   └── backgrounds/    # Dynamic background images
-└── README.md           # Project documentation
-🚀 Getting Started
-Prerequisites
+<img width="1881" height="834" alt="Screenshot 2026-03-09 134913" src="https://github.com/user-attachments/assets/8d662ea3-221c-4565-95e2-5a412af0603d" />
+
 A modern web browser (Chrome, Firefox, Safari, Edge)
 
 Code editor (VS Code, Sublime Text, etc.)
